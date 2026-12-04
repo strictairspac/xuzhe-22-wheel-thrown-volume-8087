@@ -5,6 +5,7 @@ import Shell from './Shell'
 import Overview from './pages/Overview'
 import Records from './pages/Records'
 import Workbench from './pages/Workbench'
+import GiftBox from './pages/GiftBox'
 import Handoff from './pages/Handoff'
 import { applyTheme, routes } from './core/workspace'
 import '@fontsource/barlow/400.css'
@@ -13,12 +14,14 @@ import '@fontsource/ibm-plex-mono/600.css'
 import './styles/base.css'
 import './styles/layout.css'
 import './styles/results.css'
+import './styles/giftbox.css'
 
 const router = createBrowserRouter([{ element: <Shell />, children: [
   { path: routes[0], element: <Overview /> },
   { path: routes[1], element: <Records /> },
   { path: routes[2], element: <Workbench /> },
-  { path: routes[3], element: <Handoff /> },
+  { path: routes[3], element: <GiftBox /> },
+  { path: routes[4], element: <Handoff /> },
   { path: '*', element: <Navigate to="/" replace /> },
 ] }])
 

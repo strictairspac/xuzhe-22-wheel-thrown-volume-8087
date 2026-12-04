@@ -40,7 +40,7 @@ export default function Workbench() {
           {items.map(item => <label key={item.id}><input type="checkbox" checked={!excluded.includes(item.id)} onChange={() => toggle(item.id)} />{item.name}</label>)}
         </fieldset>
         <div className="actions"><Button primary type="submit" disabled={role === 'reader'}>{meta.action}</Button>
-          {run && <Link className="app-link" to="/handoff">转到{meta.modules[3]}</Link>}
+          {run && <Link className="app-link" to="/handoff">转到{meta.modules.find(name => name === '打样交底') ?? '打样交底'}</Link>}
         </div>
         {error && <p className="feedback" role="alert">{error}</p>}
       </form>

@@ -24,7 +24,7 @@ export default function Overview() {
     <div className="overview-grid">
       <section className="panel"><h2>今日工作</h2><p>{meta.scenario}</p><ol className="inline-list">{meta.playbook.slice(0, 3).map(step => <li key={step}>{step}</li>)}</ol></section>
       <section className="panel"><h2>工作区进度</h2><p>{items.length} 条{meta.unit} · {runs.length} 份演算 · {handoffs.length} 份已签发交接凭证</p>
-        <Link className="app-link" to="/handoff">查看{meta.modules[3]}</Link>
+        <Link className="app-link" to="/handoff">查看{meta.modules.find(name => name === '打样交底') ?? '打样交底'}</Link>
       </section>
     </div>
   </main>
